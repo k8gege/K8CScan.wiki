@@ -1,2 +1,2 @@
-# 1.MS17-010漏洞扫描
+### 1.MS17-010 Scan
 ![SmbScan](https://github.com/k8gege/K8CScan/blob/master/Images/SmbScan.PNG)
