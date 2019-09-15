@@ -1,20 +1,30 @@
 ### 1.SmbScan MS17-010漏洞扫描
 ![SmbScan](https://github.com/k8gege/K8CScan/blob/master/Images/SmbScan.PNG)
 ### 2.OSscan 操作系统探测
+通过SMB、多端口、Banner等方式探测（存活主机、主机名、域名、操作系统版本、开放服务等）<br>
 ![OSscan](https://github.com/k8gege/K8CScan/blob/master/Images/OSscan.PNG)
 ### 3.存活主机扫描
 ![OnlinePC](https://github.com/k8gege/K8CScan/blob/master/Images/OnlinePC.PNG)
-### 4.WebScan 内网Web扫描
+### 4.WebScan Web扫描
+内网站点扫描，获取服务器Banner、网页标题<br>
 ![WebScan](https://github.com/k8gege/K8CScan/blob/master/Images/WebScan.PNG)
 ### 5.FtpScan FTP密码扫描
 需上传user.txt和pass.txt至beacon工作目录<br>
 ![FtpScan](https://github.com/k8gege/K8CScan/blob/master/Images/FtpScan.PNG)
 ### 6.WmiScan Win密码扫描
-需上传user.txt和pass.txt至beacon工作目录<br>
+Wmi方式批量爆破内网主机帐密,需上传user.txt和pass.txt至beacon工作目录<br>
 ![WmiScan](https://github.com/k8gege/K8CScan/blob/master/Images/WmiScan.PNG)
 ### 7.CiscoScan 思科设备扫描
+(IP、设备型号、主机名、Boot、硬件版本)<br>
 ![CiscoScan](https://github.com/k8gege/K8CScan/blob/master/Images/CiscoScan.PNG)
-### 8.SameWeb 同服站点扫描
+### 8.UrlScan C段域名URL扫描
+通过源码获取域名或URL，但不验证IP,适用于内网扫描时，目标域名指向外网IP<br>
+或者通过域名判断内网站点是何产品，比如出现cisco.com域名，说明此为cisco设备<br>
+![UrlScan](https://github.com/k8gege/K8CScan/blob/master/Images/UrlScan.PNG)
+### 9.SameWeb C段旁站扫描
+通过源码获取域名并验证IP，返回正确的同服站点,非bing或爱站等方式,即内网不可上网也可扫描<br>
+验证IP主要适用于，外网扫描时旁站，因为获取的域名指向外网时，无法通过IP判断是否属于同服<br>
 ![SameWeb](https://github.com/k8gege/K8CScan/blob/master/Images/SameWeb.PNG)
-### 9.WeblogicExp WeblogicExp
+### 10.WeblogicExp & WeblogicPoc
+Weblogic漏洞扫描两个模块,一个是只扫描是否存在漏洞，另一个是扫描并且GetShell<br>
 ![WeblogicExp](https://github.com/k8gege/K8CScan/blob/master/Images/WeblogicExp.PNG)
