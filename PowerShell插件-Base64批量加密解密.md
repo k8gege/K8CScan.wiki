@@ -1,4 +1,8 @@
-<p>&nbsp;</p>
+<p><span style="font-size: 18px;"><strong>前言</strong></span></p>
+<p>今天抽空更新了Cscan，新增对C#编译的EXE动态调用，新增对PowerShell脚本动态调用(无论是否安装PowerShell)</p>
+<p>增加一个字符串列表str.txt，用于存放任意字符串，比如帐号密码、路径、后台字典等等，关键看你编写的插件功能。</p>
+<p>本文以Base64和Hex加解密为例，演示4.0版本对C# EXE的调用以及对PowerShell的调用，让大家更好的定制功能</p>
+<p>C#编译的exe插件名称为netscan.exe，加载优先级次于netscan.dll，PowerShell插件名称为psscan.ps1,优先级次于exe</p>
 <p><span style="font-size: 18px;"><strong>示例一、PowerShell插件</strong></span></p>
 <p><strong>0x001 PowerShell插件Base64解密</strong></p>
 <p>代码</p>
