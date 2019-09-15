@@ -14,4 +14,7 @@
 ![WmiScan](https://github.com/k8gege/K8CScan/blob/master/Images/WmiScan.PNG)
 ### 7.CiscoScan 思科设备扫描
 ![CiscoScan](https://github.com/k8gege/K8CScan/blob/master/Images/CiscoScan.PNG)
-
+### 8.SameWeb 同服站点扫描
+![SameWeb](https://github.com/k8gege/K8CScan/blob/master/Images/SameWeb.PNG)
+9.WeblogicExp WeblogicExp
+![WeblogicExp](https://github.com/k8gege/K8CScan/blob/master/Images/WeblogicExp.PNG)
