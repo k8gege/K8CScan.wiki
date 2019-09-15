@@ -20,7 +20,7 @@ IP、Mac、机器名<br>
 需上传user.txt和pass.txt至beacon工作目录<br>
 ![FtpScan](https://github.com/k8gege/K8CScan/blob/master/Images/FtpScan.PNG)
 ### 6.WmiScan Win密码扫描
-Wmi方式批量爆破内网主机帐密,需上传user.txt和pass.txt至beacon工作目录<br>
+Wmi方式批量爆破内网主机帐密,需上传user.txt和pass.txt至工作目录<br>
 ![WmiScan](https://github.com/k8gege/K8CScan/blob/master/Images/WmiScan.PNG)
 ### 7.CiscoScan 思科设备扫描
 (IP、设备型号、主机名、Boot、硬件版本)<br>
