@@ -1,23 +1,23 @@
-# [+] 主程序   K8Cscan5.0.rar 大型内网渗透扫描器,自带11个扫描功能,支持Cobalt Strike
-# [+] 模块插件 SmbScan MS17-010漏洞扫描模块[5.0自带]
-# [+] 模块插件 UrlScan URL域名扫描模块(基于源码获取)[5.0自带]
-# [+] 模块插件 SameWeb 同服域名扫描模块(基于源码获取)[5.0自带]
-# [+] 模块插件 K8Cscan Moudle CiscoScan.rar Cisco思科设备扫描插件[5.0自带]
-# [+] 模块插件 K8Cscan Moudle WebBanner.rar 内网Web信息扫描[5.0自带]
-# [+] 模块插件 K8Cscan Moudle WeblogicScan & Exploit.rar[5.0自带]
-# [+] 模块插件 K8Cscan Moudle OSScan.rar 系统版本探测[5.0自带]
-# [+] 模块插件 K8Cscan Moudle FtpScan.rar Ftp密码扫描[5.0自带]
-# [+] 模块插件 K8Cscan Moudle MysqlScan.rar Mysql密码扫描
-# [+] 模块插件 K8Cscan Moudle OnlinePC.rar 存活主机扫描[5.0自带]
-# [+] 模块插件 K8Cscan Moudle WebBanner.rar 内网Web信息扫描[5.0自带]
-# [+] 模块插件 K8Cscan Moudle WmiScan.rar Wmi扫描Win系统密码[5.0自带]
-# [+] 独立工具 K8Cscan for SameWeb.rar C段旁站扫描工具
-# [+] 独立工具 K8Cscan for SubDomain.rar 子域名扫描工具
-# [+] Demo源码 支持自定义插件、EXE、脚本等（附C#/VC/Delphi/Python源码)
-# [+] 模块插件 K8Cscan Moudle PortScan.cs  端口扫描插件成品&源码
-# [+] 模块插件 K8Cscan Moudle Host2IP.rar 域名解析/主机名转IP
-# [+] 模块插件 C# netscan 存活主机 & Web信息插件成品&源码
-# [+] 模块插件 K8Cscan Moudle Base64Enc(C#EXE) Base64加密
-# [+] 模块插件 K8Cscan Moudle Base64Dec(C#EXE) Base64解密
-# [+] 模块插件 K8Cscan Moudle HexDec(PSH)          Hex解密
-# [+] 模块插件 K8Cscan Moudle Base64Dec(PSH)     Base64解密
+# 主程序   K8Cscan5.0.rar 大型内网渗透扫描器,自带11个扫描功能,支持Cobalt Strike
+# 模块插件 SmbScan MS17-010漏洞扫描模块[5.0自带]
+# 模块插件 UrlScan URL域名扫描模块(基于源码获取)[5.0自带]
+# 模块插件 SameWeb 同服域名扫描模块(基于源码获取)[5.0自带]
+# 模块插件 K8Cscan Moudle CiscoScan.rar Cisco思科设备扫描插件[5.0自带]
+# 模块插件 K8Cscan Moudle WebBanner.rar 内网Web信息扫描[5.0自带]
+# 模块插件 K8Cscan Moudle WeblogicScan & Exploit.rar[5.0自带]
+# 模块插件 K8Cscan Moudle OSScan.rar 系统版本探测[5.0自带]
+# 模块插件 K8Cscan Moudle FtpScan.rar Ftp密码扫描[5.0自带]
+# 模块插件 K8Cscan Moudle MysqlScan.rar Mysql密码扫描
+# 模块插件 K8Cscan Moudle OnlinePC.rar 存活主机扫描[5.0自带]
+# 模块插件 K8Cscan Moudle WebBanner.rar 内网Web信息扫描[5.0自带]
+# 模块插件 K8Cscan Moudle WmiScan.rar Wmi扫描Win系统密码[5.0自带]
+# 独立工具 K8Cscan for SameWeb.rar C段旁站扫描工具
+# 独立工具 K8Cscan for SubDomain.rar 子域名扫描工具
+# Demo源码 支持自定义插件、EXE、脚本等（附C#/VC/Delphi/Python源码)
+# 模块插件 K8Cscan Moudle PortScan.cs  端口扫描插件成品&源码
+# 模块插件 K8Cscan Moudle Host2IP.rar 域名解析/主机名转IP
+# 模块插件 C# netscan 存活主机 & Web信息插件成品&源码
+# 模块插件 K8Cscan Moudle Base64Enc(C#EXE) Base64加密
+# 模块插件 K8Cscan Moudle Base64Dec(C#EXE) Base64解密
+# 模块插件 K8Cscan Moudle HexDec(PSH)          Hex解密
+# 模块插件 K8Cscan Moudle Base64Dec(PSH)     Base64解密
