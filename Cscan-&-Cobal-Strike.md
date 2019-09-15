@@ -1,7 +1,8 @@
 ### 前言
 Cscan5.0支持Cobalt Strike,自带10个扫描功能<br>
 加载脚本K8Cscan.cna,通过Cscan help查看用法<br>
-
+批量IP或IP段，需上传ip.txt或ip24.txt依次类推<br>
+单个ip或单个C段,直接ip或ip/24即可无需文件上传<br>
 ### 1.SmbScan MS17-010漏洞扫描
 IP、SMB漏洞、机器名、操作系统版本<br>
 ![SmbScan](https://github.com/k8gege/K8CScan/blob/master/Images/SmbScan.PNG)
