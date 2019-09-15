@@ -1,5 +1,4 @@
-# Cscan & Cobalt Strike
-支持Cobalt Strike,10个扫描功能
+Cscan5.0支持Cobalt Strike,10个扫描功能
 
 ### 1.SmbScan MS17-010漏洞扫描
 IP、SMB漏洞、机器名、操作系统版本<br>
