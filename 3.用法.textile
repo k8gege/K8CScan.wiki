@@ -1,0 +1,52 @@
+5.0用法:
+========================================================================
+C:\Users\K8gege\Desktop\K8Cscan5.0>Cscan help
+Usage:
+Cscan
+Cscan ip
+Cscan ip ScanType
+Cscan nocheck
+Cscan nocheck ip
+Cscan nocheck ip ScanType
+
+
+ip: [ip ip/24 ip/26 ip/8]
+scantype: [OnlinePC SmbScan OSscan CiscoScan]
+scantype: [WebScan SameWeb UrlScan]
+scantype: [WeblogicPoc WeblogicExp]
+scantype: [FtpScan WmiScan]
+Txt load order
+ip24.txt > ip16.txt > ip.txt > url.txt > str.txt
+Moudle load order
+netscan.exe > netscan.dll > psscan.ps1 > vcscan.dll > descan.dll > Cscan.ini
+
+Example: Cscan 192.168.1.8/24 OnlinePC
+
+ 
+
+4.0用法:
+========================================================================
+检测存活(目标内外网均可使用)
+cscan (直接运行)
+cscan 192.168.1.108 (单个IP)
+cscan 192.168.1.108/24 (C段)
+cscan 192.168.1.108/16 (B段)
+cscan 192.168.1.108/8  (A段)
+cscan 192.168.1.0 192.168.5.0 (C段范围)
+不存测存活(代理或禁ICMP时用)
+cscan nocheck (直接运行)
+cscan nocheck 192.168.1.108 (单个IP)
+cscan nocheck 192.168.1.108/24 (C段)
+cscan nocheck 192.168.1.108/16 (B段)
+cscan nocheck 192.168.1.108/8  (A段)
+cscan nocheck 192.168.1.0 192.168.5.0 (C段范围)
+
+支持URL或IP端口参数
+cscan.exe http://192.168.1.106:7001
+cscan.exe 192.168.1.106:7001
+
+PS:直接运行默认扫描当前机器C段，批量C段(ip24.txt)，批量B段(ip16.txt),批量A段(不支持)
+   批量IP(ip.txt),批量URL使用url.txt,调用优先级ip24.txt>>ip16.txt>>ip.txt>>str.txt>>url.txt，
+   文件名中的20、30、35、40、45等为.NET版本，根据环境选择,主程序与DLL均需对应，
+   理论上动态加载的只要EXE可运行即可，插件是DLL还是EXE还是PSH都不会有影响
+   建议：为了兼容C#的exe或dll建议3.5，PowerShell建议2.0即Win7自带版本编写
