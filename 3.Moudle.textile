@@ -1,4 +1,4 @@
-# 主程序   K8Cscan5.0.rar 大型内网渗透扫描器,自带11个扫描功能,支持Cobalt Strike
+# 主程序   K8Cscan5.0.rar 大型内网渗透扫描器,内置18个功能,支持Cobalt Strike
 # 模块插件 SmbScan MS17-010漏洞扫描模块[5.0自带]
 # 模块插件 UrlScan URL域名扫描模块(基于源码获取)[5.0自带]
 # 模块插件 SameWeb 同服域名扫描模块(基于源码获取)[5.0自带]
