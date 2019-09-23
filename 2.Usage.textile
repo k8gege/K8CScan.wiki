@@ -1,25 +1,26 @@
 5.0:
 ========================================================================
-C:\Users\K8gege\Desktop\K8Cscan5.0>Cscan help
+C:\Users\K8team\Desktop\upload\K8Cscan5.0\CS\K8moudle>Cscan help
+Cscan 5.0
 Usage:
 Cscan
-Cscan ip
-Cscan ip ScanType
+Cscan IP
+Cscan IP ScanType
 Cscan nocheck
 Cscan nocheck ip
-Cscan nocheck ip ScanType
+Cscan nocheck IP ScanType
 
-
-ip: [ip ip/24 ip/26 ip/8]
-scantype: [OnlinePC SmbScan OSscan CiscoScan]
-scantype: [WebScan SameWeb UrlScan]
-scantype: [WeblogicPoc WeblogicExp]
-scantype: [FtpScan WmiScan]
+IP: [ip ip/24 ip/26 ip/8]
+ScanType: [OnlinePC OSscan CiscoScan]
+ScanType: [WebScan WebScan2 SameWeb UrlScan WhatCMS Host2IP Domain2IP]
+ScanType: [SmbScan WeblogicPoc WeblogicExp]
+ScanType: [FtpScan WmiScan IpcScan MysqlScan MssqlScan OracleScan SSHscan]
+ScanType: [EnumMSSQL EnumShare]
 Txt load order
 ip24.txt > ip16.txt > ip.txt > url.txt > str.txt
 Moudle load order
 netscan.exe > netscan.dll > psscan.ps1 > vcscan.dll > descan.dll > Cscan.ini
-
+Example: Cscan 192.168.1.8 OnlinePC
 Example: Cscan 192.168.1.8/24 OnlinePC
 
  
