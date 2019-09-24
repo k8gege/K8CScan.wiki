@@ -90,3 +90,7 @@
 <p>&nbsp;结果</p>
 <p><img src="https://img2018.cnblogs.com/blog/1463611/201908/1463611-20190809202806436-443193048.png" alt="" /></p>
 <p>&nbsp;</p>
+
+Cscan5.0已集成
+### 21.EnBase64/DeBase64  Base64密码批量加密解密
+![](https://github.com/k8gege/K8CScan/blob/master/Images/Base64.PNG)
