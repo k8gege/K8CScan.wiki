@@ -38,7 +38,7 @@
 </pre>
 </div>
 <p>结果</p>
-![](https://github.com/k8gege/K8CScan/blob/master/Images/enbase64exe.png)
+<img src=https://github.com/k8gege/K8CScan/blob/master/Images/enbase64exe.png></img>
 <p><strong>0x004 C# EXE插件之Base64解密</strong></p>
 <p>代码</p>
 <div class="cnblogs_Highlighter">
@@ -88,7 +88,7 @@
 </pre>
 </div>
 <p>结果</p>
-![](https://github.com/k8gege/K8CScan/blob/master/Images/Debase64exe.png)
+<img src=https://github.com/k8gege/K8CScan/blob/master/Images/debase64exe.png></img>
 <p>&nbsp;</p>
 
 Cscan5.0已集成
