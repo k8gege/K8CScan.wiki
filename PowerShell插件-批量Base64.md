@@ -23,7 +23,7 @@ function ConvertFrom-Base64String([string]$string)
 </pre>
 </div>
 <p>结果</p>
-<img src=https://github.com/k8gege/K8CScan/blob/master/Images/enbase64psh.png></img>
+<img src=https://github.com/k8gege/K8CScan/blob/master/Images/EnBase64Psh.png></img>
 <p><strong>0x002 PowerShell插件Hex解密</strong></p>
 <p>代码</p>
 <div class="cnblogs_Highlighter">
