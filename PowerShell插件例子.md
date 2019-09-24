@@ -40,3 +40,6 @@ return $result
 <p>&nbsp;结果</p>
 <img src=https://github.com/k8gege/K8CScan/blob/master/Images/deBase64Psh.png></img>
 <p>&nbsp;</p>
+Cscan5.0已集成
+### 21.EnBase64/DeBase64  Base64密码批量加密解密
+![](https://github.com/k8gege/K8CScan/blob/master/Images/Base64.PNG)
