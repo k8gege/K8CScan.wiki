@@ -38,5 +38,5 @@ return $result
 </pre>
 </div>
 <p>&nbsp;结果</p>
-<img src=https://github.com/k8gege/K8CScan/blob/master/Images/debase64psh.png></img>
+<img src=https://github.com/k8gege/K8CScan/blob/master/Images/DeBase64Psh.png></img>
 <p>&nbsp;</p>
