@@ -1,3 +1,27 @@
+Cscan 5.2
+Usage:
+Cscan
+Cscan IP
+Cscan IP ScanType
+Cscan nocheck
+Cscan nocheck ip
+Cscan nocheck IP ScanType
+
+IP: [ip ip/24 ip/26 ip/8]
+ScanType:(Discover/Crack/Encode)
+[OnlineIP OnlinePC OSscan CiscoScan]
+[WebScan WebScan2 SameWeb UrlScan WhatCMS Host2IP Domain2IP]
+[MS17010 WeblogicPoc WeblogicExp PhpStudyPoc]
+[FtpScan WmiScan IpcScan SmbScan MysqlScan MssqlScan OracleScan SSHscan]
+[EnumMSSQL EnumShare]
+[EnHex DeHex EnBase64 DeBase64]
+Txt load order
+ip24.txt > ip16.txt > ip.txt > url.txt > str.txt
+Moudle load order
+netscan.exe > netscan.dll > psscan.ps1 > vcscan.dll > descan.dll > Cscan.ini
+Example: Cscan 192.168.1.8 OnlinePC
+Example: Cscan 192.168.1.8/24 OnlinePC
+
 5.0:
 ========================================================================
 C:\Users\K8team\Desktop\upload\K8Cscan5.0\CS\K8moudle>Cscan help
