@@ -25,7 +25,7 @@ PUT /fileserver/%20/%20<br>
 
 ![](https://github.com/k8gege/K8CScan/blob/master/ExpGenerator/Demo/ActiveMQGetShell2.PNG)
 ### 0x003 移动shell
-根目录和fileserver均不解析JSP文件,只有admin和api目录解析<br>
+根目录和fileserver均不解析JSP文件,好在admin和api目录可以解析<br>
 ![](https://github.com/k8gege/K8CScan/blob/master/ExpGenerator/Demo/ActiveMQGetShell3.PNG)
 ### 0x004 Cscan调用
 ![](https://github.com/k8gege/K8CScan/blob/master/ExpGenerator/Demo/ActiveMQGetShell4.PNG)
