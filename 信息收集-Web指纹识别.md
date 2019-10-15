@@ -1,6 +1,6 @@
-### 18.WhatCMS Web指纹识别插件支持国内外主流33种CMS
-url.txt指定站点或批量站点扫描,也可扫描整个C段部分web端口对应CMS<BR>
-指纹识别包括但不限于以下41种CMS<BR>
+### 18.WhatCMS Web指纹识别插件支持国内外主流41种CMS
+指定站点或批量站点扫描url.txt,也可扫描整个C段部分web端口对应CMS<BR>
+包括但不限于以下41种CMS<BR>
 * 1 Discuz
 * 2 DeDecms
 * 3 phpwind
