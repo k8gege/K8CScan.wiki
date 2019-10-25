@@ -1,4 +1,5 @@
-### 18.WhatCMS 指纹识别支持62种Web应用
+# K8Cscan 20191025
+### 18.WhatCMS 指纹识别支持75种应用
 指定站点或批量站点扫描url.txt,也可扫描整个C段部分web端口对应CMS<BR>
 包括但不限于以下CMS<BR>
 0 Login or Manage<br>
@@ -64,4 +65,16 @@
 60 Cisco Unified Contact Center<br>
 61 Cisco Finesse<br>
 62 Cisco Prime License Manager<br>
+63 Apache[RedHat]<br>
+64 Apache[Debian]<br>
+65 Apache[Win32]<br>
+66 WebLogic[Maybe]<br>
+67 IIS7<br>
+68 403 Page<br>
+69 404 Page<br>
+70 Access Denied Page<br>
+71 Jetty<br>
+72 Service Unavailable Page<br>
+73 Eaton System
 ![](https://github.com/k8gege/K8CScan/blob/master/Images/WhatCMS.png)
+Video: [指纹识别内网Web&GetShell教程](https://github.com/k8gege/K8CScan/blob/master/Video/K8Cscan%20WhatCMS%20GetShell.rar)
