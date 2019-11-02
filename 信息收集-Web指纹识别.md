@@ -1,6 +1,7 @@
-# K8Cscan 20191025
+# K8Cscan 20191101
 ### 18.WhatCMS 指纹识别支持75种应用
-指定站点或批量站点扫描url.txt,也可扫描整个C段部分web端口对应CMS<BR>
+Example: Cscan 192.168.1.8/24 WahtCMS<br>
+指定站点或批量站点扫描url.txt,也可扫描整个C段部分web端口对应CMS、中间件、页面类型<BR>
 包括但不限于以下CMS<BR>
 0 Login or Manage<br>
 1 Discuz<br>
