@@ -10,4 +10,4 @@ Check</br>
 Exploit<br>
 <img src="https://github.com/k8gege/PhpStudyDoor/blob/master/PhpStudyExp.PNG"></img></br>
 
-<br>Exploit: https://github.com/k8gege/PhpStudyDoor
+<br>Exploit: https://github.com/k8gege/PhpStudyDoor<br>
