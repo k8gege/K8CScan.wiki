@@ -1,3 +1,4 @@
+# Cscan调用外部程序命令例子 批量Win上控
 <p><strong><span style="font-size: 18px;">0x000 调用原理</span></strong></p>
 <p>Cscan调用外部程序有两种方式，一是编写DLL，二是配置文件</p>
 <p>编写DLL文件对于不懂编程的人来说可能会很难(虽然支持各语言)</p>
