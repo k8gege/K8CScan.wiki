@@ -1,4 +1,4 @@
-### Ladon5.5 20191109 wiki update 20191114
+### Ladon5.5 20191109 wiki 20191114
 ### 前言
 Ladon 5.5支持Cobalt Strike,内置28个功能模块<br>
 加载脚本K8Ladon.cna,通过Ladon help查看用法<br>
